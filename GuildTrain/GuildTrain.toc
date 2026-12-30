@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Guild Train
+## Notes: Train a random guildmate who has opted in. Type /gtrain for commands.
+## IconTexture: Interface\AddOns\GuildTrain\Media\Train
+## AddonCompartmentFunc: GuildTrain_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: GuildTrain_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: GuildTrain_OnAddonCompartmentLeave
+## Version: 0.4.0
+## SavedVariables: GuildTrainDB
+## SavedVariablesPerCharacter: GuildTrainCharDB
+
+Core.lua
+Comm.lua
+Train.lua
+UI.lua
+Options.lua
